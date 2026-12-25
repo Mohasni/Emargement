@@ -22,7 +22,7 @@
 |---|---|
 | **Le besoin** | Remplacer les feuilles de présence papier et le suivi manuel des absences |
 | **Utilisateurs** | Administrateur, formateur, stagiaire |
-| **Cadre** | Projet en équipe, réalisé pendant ma formation de Concepteur Développeur d'Applications (2026) |
+| **Cadre** | Projet en équipe, réalisé en alternance chez Novadvis, pendant ma formation de Concepteur Développeur d'Applications (2026) |
 | **Mon rôle** | Développeur full-stack : près de la moitié du code, côté API et côté interface |
 
 ## Ce que fait l'application
